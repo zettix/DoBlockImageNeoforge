@@ -1,0 +1,2 @@
+git config --global --unset credential.helper
+git remote set-url origin git@github.com:zettix/DoBlockImageNeoforge.git
