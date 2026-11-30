@@ -1,0 +1,13 @@
+{
+  "itemGroup.doblockimage": "Example Mod Tab",
+  "block.doblockimage.example_block": "Example Block",
+  "item.doblockimage.example_item": "Example Item",
+
+  "doblockimage.configuration.title": "DoBlockImage Configs",
+  "doblockimage.configuration.section.doblockimage.common.toml": "DoBlockImage Configs",
+  "doblockimage.configuration.section.doblockimage.common.toml.title": "DoBlockImage Configs",
+  "doblockimage.configuration.items": "Item List",
+  "doblockimage.configuration.logDirtBlock": "Log Dirt Block",
+  "doblockimage.configuration.magicNumberIntroduction": "Magic Number Text",
+  "doblockimage.configuration.magicNumber": "Magic Number"
+}
